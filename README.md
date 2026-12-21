@@ -47,6 +47,12 @@ Bodza combines Hungarian task recognition with local inference. Two weight matri
 
 A practical failure surfaced in all three Hungarian JSON extraction prompts. The model used the fruit name as a key instead of producing the requested fields. The next experiment should test schema validation on fresh prompts.
 
+## Research experiments
+
+I proposed three experiments in weight compression (HMW), restoration checks (LLV) and context-dependent feedback (DLMF). A separate 48-question evaluation exposed the limits of each approach. Broad compression scored 0/48. In a narrower follow-up, both HMW and direct Q8_0 quantization scored 30/48. Feedback gained three answers and lost two relative to its baseline.
+
+[Read the research notes](docs/research.md) · [Inspect the paired results](benchmark/research.csv)
+
 ## Repository scope
 
 - [Two live solvers](src/quantities.mjs) extracted from the Hungarian runtime.
