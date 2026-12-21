@@ -4,7 +4,7 @@
 
 Can a local language model handle Hungarian time arithmetic more reliably with a small amount of task-specific code? On a fixed set of 30 Hungarian prompts, enabling Bodza's modules raised the score from **8 to 17**. Nine answers improved and none regressed.
 
-[Explore the recorded answers](docs/index.html) · [Hungarian project brief (PDF)](docs/bodza-hu.pdf) · [Evaluation protocol](docs/method.md) · [Licensing and provenance](docs/rights.md)
+[English project brief (PDF)](docs/bodza-english.pdf) · [Explore the recorded answers](docs/index.html) · [Hungarian project brief (PDF)](docs/bodza-hu.pdf) · [Evaluation protocol](docs/method.md) · [Licensing and provenance](docs/rights.md)
 
 ## Try two solvers in under a minute
 
