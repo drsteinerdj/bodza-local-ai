@@ -1,0 +1,10 @@
+*.gguf
+*.bin
+*.safetensors
+*.npz
+*.pt
+.env*
+node_modules/
+*.log
+private/
+.DS_Store

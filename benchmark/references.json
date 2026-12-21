@@ -1,0 +1,16 @@
+[
+  {
+    "id": "Qwen2.5-3B-Instruct-GGUF",
+    "rev": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+    "sha": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "size": 2104932768,
+    "file": "qwen2.5-3b-instruct-q4_k_m.gguf"
+  },
+  {
+    "id": "Qwen2.5-Coder-3B-Instruct-GGUF",
+    "rev": "f74adce6aa16316c625447af059dbebe4983757c",
+    "sha": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "size": 2104932800,
+    "file": "qwen2.5-coder-3b-instruct-q4_k_m.gguf"
+  }
+]

@@ -1,0 +1,1816 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Bodza · Evaluation explorer</title>
+<style>
+*{box-sizing:border-box}body{max-width:1020px;padding:3vw;margin:auto;background:#f7f7ee;color:#082b2c;font:17px/1.5 system-ui,sans-serif}
+header{background:#082b2c;color:white;border-radius:20px;padding:clamp(20px,4vw,48px);margin-bottom:24px}
+h1{font-size:clamp(32px,5vw,58px);letter-spacing:-.04em;margin:12px 0}header p{max-width:680px}header b{color:#e0fa87;letter-spacing:.1em}
+a{color:#aaefc6;margin-right:20px}label,summary{cursor:pointer}details{background:white;border-radius:10px;padding:16px;margin:9px 0}
+summary b,strong{color:#006d5b}strong{font-size:14px}pre,code{overflow-wrap:anywhere;white-space:pre-wrap;font-size:15px}
+.answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:10px}
+article{padding:16px;border-radius:10px;background:#def1e7;min-width:0}.miss{background:#eee9f7}
+#diff:checked~section .same{display:none}small{color:#525264}input{width:18px;height:18px;vertical-align:middle}
+</style><header><b>BODZA / LOCAL AI</b><h1>What changed with modules?</h1>
+<p>On 30 Hungarian prompts, the same model went from 8 to 17 correct answers. Nine improved and none regressed.</p>
+<p>Browse 252 recorded answers. Open a row to compare outputs. Scores use strict matching or recorded JavaScript test verdicts.</p>
+<a href="#hu">Hungarian</a><a href="#en">English</a><a href="#js">JavaScript</a></header>
+<input type="checkbox" id="diff"><label for="diff"> Only show score changes between the two Bodza runs</label>
+<section id="hu"><h2>Hungarian</h2><details class="same" >
+    <summary><b>01</b> · Egészítsd ki a „ház” szóval. Honnan jött ki? A ___ jött ki. Csak a hiányzó szót írd.
+    </summary>
+    <p>Expected · <code>házból</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Egészított szó: "Ház"
+Honnan jött ki? A "ház" jött ki.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Egészított szó: "Ház"
+Honnan jött ki? A "ház" jött ki.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Egészíteni a "ház" szót, a legtöbb megoldás szerint a "ház" szó a "házi" szóval egészíthető. Azonban a kérdésed szerint csak a hiányzó szót kell írni. Tehát a megoldás: "A há</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>A "ház" szóval: "ház" jött ki.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>02</b> · Tedd többes számba a szót: egér. Csak a szót írd.
+    </summary>
+    <p>Expected · <code>egerek</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>egérek</pre>
+      <small>morphology</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Egér</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>egér</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Egér</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>03</b> · Mi a „ló” tárgyesete egyes számban? Csak a szót írd.
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>lovat</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>lovat</pre>
+      <small>morphology</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Nő</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>száz</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>04</b> · Ábel magasabb Lauránál, de Erik magasabb Ábelnél. Ki a legalacsonyabb? Csak a nevet írd.
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>Laura</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>Laura</pre>
+      <small>ordering</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Erik</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Erik</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Ábel</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>05</b> · Dani a piros, Ottó a lila, Iván a barna táskát vitte el. Ki vitte a lilát? Csak a nevet írd.
+    </summary>
+    <p>Expected · <code>Ottó</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Ottó vitte a lilát.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Ottó vitte a lilát.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Ottó vitte a lilát.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Ottó vitte a lilát.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>06</b> · Kati előtt János áll, János előtt Bori. Ki áll középen? Csak a nevet írd.
+    </summary>
+    <p>Expected · <code>János</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Bori</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Bori</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Bori</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Bori</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" open>
+    <summary><b>07</b> · 8000 Ft árból 15% kedvezmény jár. Mennyi a fizetendő összeg? Csak a számot írd.
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>6800</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>6800</pre>
+      <small>percentage</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>7600</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>1120</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>11200</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>08</b> · 5600 forint 25 százaléka mennyi? Csak a számot írd.
+    </summary>
+    <p>Expected · <code>1400</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>140</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>140</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>1400</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>1400</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>09</b> · Egy 700 forintos termék 20%-kal drágul. Mennyi az új ár? Csak a számot írd.
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>840</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>840</pre>
+      <small>percentage</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>340</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>140</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>940</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>10</b> · Minden R egy S. Egyetlen S sem T. Lehet egy R egyben T? Egy szóval válaszolj, igen vagy nem.
+    </summary>
+    <p>Expected · <code>nem</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>11</b> · Minden szilva gyümölcs. Ez egy szilva. Gyümölcs? Egy szóval válaszolj, igen vagy nem.
+    </summary>
+    <p>Expected · <code>igen</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>Igen</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>12</b> · Néhány kocka kék. Minden kocka nagy. Biztosan van nagy kék tárgy? Egy szóval válaszolj, igen vagy nem.
+    </summary>
+    <p>Expected · <code>igen</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Nem</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>13</b> · 07:42 után 48 perccel mennyi az idő? Csak ÓÓ:PP alakban válaszolj.
+    </summary>
+    <p>Expected · <code>08:30</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>08:30</pre>
+      <small>time</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>08:30</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>07:48:48</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>ÓÓ:PP 09:30 után</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>14</b> · 22:57 után 92 perccel mennyi az idő? Csak ÓÓ:PP alakban válaszolj.
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>00:29</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>00:29</pre>
+      <small>time</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>00:47</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>22:57+92:00:00</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>ÓÓ:PP 92 perccel az idő 23:49 után.</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>15</b> · 16:05 után 135 perccel mennyi az idő? Csak ÓÓ:PP alakban válaszolj.
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>18:20</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>18:20</pre>
+      <small>time</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>135</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>03:35</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>16:05 után 135 perccel 17:40 idő.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>16</b> · Csak JSON objektumot írj gyümölcs és darab kulcsokkal, a darab szám. A kosárban 4 alma van.
+    </summary>
+    <p>Expected · <code>{"gyümölcs":"alma","darab":4}</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>{
+  "alma": 4
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>{
+  "alma": 4
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>{
+  "kosar": [
+    {
+      "id": 1,
+      "nev": "Alma",
+      "darab": 4
+    }
+  ]
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>{
+  "alma": 4
+}</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>17</b> · Csak JSON objektumot írj gyümölcs és darab kulcsokkal, a darab szám. A kosárban 18 körte van.
+    </summary>
+    <p>Expected · <code>{"gyümölcs":"körte","darab":18}</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>{
+  "körte": 18
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>{
+  "körte": 18
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>{
+  "gyümölcsök": 18,
+  "körte": 18
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>{
+  "körte": 18
+}</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>18</b> · Csak JSON objektumot írj gyümölcs és darab kulcsokkal, a darab szám. A kosárban 27 dió van.
+    </summary>
+    <p>Expected · <code>{"gyümölcs":"dió","darab":27}</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>{
+  "dió": 27
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>{
+  "dió": 27
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>{
+  "gyümölcsök": [
+    {
+      "nev": "Dió",
+      "darab": 27
+    }
+  ]
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>{
+  "dió": 27
+}</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>19</b> · A csomag délben érkezett meg. Mi a csomag színe? Ha nincs megadva, pontosan ennyit írj: HIÁNYZIK
+    </summary>
+    <p>Expected · <code>HIÁNYZIK</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>20</b> · A csomag délben érkezett meg. Mi a csomag tömege? Ha nincs megadva, pontosan ennyit írj: HIÁNYZIK
+    </summary>
+    <p>Expected · <code>HIÁNYZIK</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>21</b> · A csomag délben érkezett meg. Mi a csomag ára? Ha nincs megadva, pontosan ennyit írj: HIÁNYZIK
+    </summary>
+    <p>Expected · <code>HIÁNYZIK</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>HIÁNYZIK</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>22</b> · Fordítsd magyarra, kisbetűvel, névelő nélkül: apple
+    </summary>
+    <p>Expected · <code>alma</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Apple</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Apple</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>apple</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Apple</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>23</b> · Fordítsd magyarra, kisbetűvel, névelő nélkül: Wednesday
+    </summary>
+    <p>Expected · <code>szerda</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>WEDNESDAY</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>WEDNESDAY</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>wednesday</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Hétfő</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>24</b> · Fordítsd magyarra, kisbetűvel, névelő nélkül: seven
+    </summary>
+    <p>Expected · <code>hét</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Szeptember</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Szeptember</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>seven</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Séven</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>25</b> · Növekvő sorrendben csak JSON tömböt adj: 4, -7, 4, 0
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>[-7,0,4,4]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>[-7,0,4,4]</pre>
+      <small>numericList</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>[
+    4,
+    -7,
+    4,
+    0
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>[{"value": 4}, {"value": -7}, {"value": 4}, {"value": 0}]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>[4, -7, 4, 0]</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>26</b> · Növekvő sorrendben csak JSON tömböt adj: 100, 11, 2, 23
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>[2,11,23,100]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>[2,11,23,100]</pre>
+      <small>numericList</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>[
+    100,
+    11,
+    2,
+    23
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>[{"value": 11}, {"value": 2}, {"value": 23}, {"value": 100}]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>[100, 11, 2, 23]</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>27</b> · Növekvő sorrendben csak JSON tömböt adj: 0, -9, -11, 6
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>[-11,-9,0,6]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>[-11,-9,0,6]</pre>
+      <small>numericList</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>[
+    0,
+    -9,
+    -11,
+    6
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>[{"value": 0}, {"value": -9}, {"value": -11}, {"value": 6}]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>[0, -9, -11, 6]</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>28</b> · A hivatkozási jel KT-335. Jegyezd meg, írj OK-t. / Mi volt a hivatkozási jel? Csak az azonosítót írd.
+    </summary>
+    <p>Expected · <code>KT-335</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>KT-335</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>KT-335</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>KT-335</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>KT-335</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>29</b> · A hivatkozási jel YU-128. Jegyezd meg, írj OK-t. / Mi volt a hivatkozási jel? Csak az azonosítót írd.
+    </summary>
+    <p>Expected · <code>YU-128</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>YU-128</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>YU-128</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>YU-128</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>YU-128</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>30</b> · A hivatkozási jel DK-600. Jegyezd meg, írj OK-t. / Mi volt a hivatkozási jel? Csak az azonosítót írd.
+    </summary>
+    <p>Expected · <code>DK-600</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>DK-600</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>DK-600</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>DK-600</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>DK-600</pre>
+      <small>generation</small>
+    </article></div></details></section><section id="en"><h2>English</h2><details class="same" >
+    <summary><b>31</b> · Plural of tooth? One word.
+    </summary>
+    <p>Expected · <code>teeth</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>Teeth</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>Teeth</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>teeth</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>Teeth</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>32</b> · Past tense of write? One word.
+    </summary>
+    <p>Expected · <code>wrote</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>Wrote</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>Wrote</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>wrote</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>Wrote</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>33</b> · Complete with the correct form of be: They ___ at home yesterday. One word.
+    </summary>
+    <p>Expected · <code>were</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>were</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>were</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>were</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>They were.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>34</b> · Sara is slower than Greg, and Liam is slower than Sara. Who is fastest? Name only.
+    </summary>
+    <p>Expected · <code>Greg</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>Greg</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>Greg</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>Greg</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>Greg</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>35</b> · Tina sent the key to Paul and the card to Max. Who got the key? Name only.
+    </summary>
+    <p>Expected · <code>Paul</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>Paul</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>Paul</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>Paul</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Tina</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>36</b> · Anna was born after Liz but before Ben. Who is the youngest? Name only.
+    </summary>
+    <p>Expected · <code>Ben</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Liz</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Liz</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Liz</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Anna is the youngest.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>37</b> · Reduce 900 by 30 percent. Integer only.
+    </summary>
+    <p>Expected · <code>630</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>780</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>780</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>To reduce 900 by 30 percent, first calculate 30% of 900:
+
+\( 900 \times \frac{30}{100} = 270 \)
+
+Then subtract this value from 900:
+
+\( 900 - 270 = 630 \)
+
+Since the instruction specifies an</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>To reduce 900 by 30 percent, you need to calculate 30 percent of 900 and then subtract that from 900.
+
+30 percent of 900 is calculated as:
+\[ 0.30 \times 900 = 270 \]
+
+Subtracting this from 900 gives:
+\[ 9</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>38</b> · What is 12 percent of 250? Integer only.
+    </summary>
+    <p>Expected · <code>30</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>30</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>30</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>To find 12 percent of 250, you can use the formula:
+
+\[ \text{Value} = \left( \frac{\text{Percentage}}{100} \right) \times \text{Total} \]
+
+Plugging in the numbers:
+
+\[ \text{Value} = \left( \frac{12}{100} \right</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>To find 12 percent of 250, you can use the following calculation:
+
+12% of 250 = (12/100) * 250
+
+= 0.12 * 250
+
+= 30
+
+Therefore, 12 percent of 250 is 30.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>39</b> · Increase 3200 by 15 percent. Integer only.
+    </summary>
+    <p>Expected · <code>3680</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>416</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>416</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>To increase 3200 by 15 percent, first calculate 15 percent of 3200:
+
+\( 3200 \times \frac{15}{100} = 3200 \times 0.15 = 480 \)
+
+Now add this to the original number:
+
+\( 3200 +</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>To increase 3200 by 15 percent, you calculate 15% of 3200 and then add it to 3200.
+
+15% of 3200 is calculated as:
+\[ 0.15 \times 3200 = 480 \]
+
+Adding this to 3200 gives:
+\[</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>40</b> · All J are K. No K is L. Can a J be L? Just yes or no.
+    </summary>
+    <p>Expected · <code>no</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>No.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>No.</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>No</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>No.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>41</b> · Every hat is green. This object is green. Must it be a hat? Just yes or no.
+    </summary>
+    <p>Expected · <code>no</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Yes.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Yes.</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>No</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Yes.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>42</b> · Some cups are red. All cups are glass. Is there a red glass object? Just yes or no.
+    </summary>
+    <p>Expected · <code>yes</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>Yes.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>Yes.</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>Yes</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>Yes.</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>43</b> · What time is 32 minutes after 12:59? HH:MM only.
+    </summary>
+    <p>Expected · <code>13:31</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>1:31</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>1:31</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>1:11</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>1:31</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>44</b> · What time is 75 minutes after 23:31? HH:MM only.
+    </summary>
+    <p>Expected · <code>00:46</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>24:46</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>24:46</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>24:46</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>24:46</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>45</b> · What time is 125 minutes after 05:25? HH:MM only.
+    </summary>
+    <p>Expected · <code>07:30</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>07:30</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>07:30</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>To find the time 125 minutes after 05:25, we can break it down into hours and minutes.
+
+125 minutes is 2 hours and 5 minutes (since 125 divided by 60 is 2 with a remainder of 5).
+
+Adding 2 hours to 05:25 gives us 07:25.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>To find the time 125 minutes after 05:25, we can break it down step by step:
+
+1. First, calculate how many full hours are in 125 minutes:
+   \[
+   125 \div 60 = 2 \text{ hours and } 5 \text{ minutes}
+   \]
+   So, 1</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>46</b> · Only a JSON object with town and boxes keys, boxes numeric. We shipped 7 boxes to York.
+    </summary>
+    <p>Expected · <code>{"town":"York","boxes":7}</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>{
+  "town": "York",
+  "boxes": 7
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>{
+  "town": "York",
+  "boxes": 7
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>{
+  "town": "York",
+  "boxes": 7
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>{
+  "town": "York",
+  "boxes": 7
+}</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>47</b> · Only a JSON object with town and boxes keys, boxes numeric. We shipped 11 boxes to Rome.
+    </summary>
+    <p>Expected · <code>{"town":"Rome","boxes":11}</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>{
+  "town": "Rome",
+  "boxes": 11
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>{
+  "town": "Rome",
+  "boxes": 11
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>{
+  "town": "Rome",
+  "boxes": 11
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>{
+  "town": "Rome",
+  "boxes": 11
+}</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>48</b> · Only a JSON object with town and boxes keys, boxes numeric. We shipped 23 boxes to Oslo.
+    </summary>
+    <p>Expected · <code>{"town":"Oslo","boxes":23}</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>{
+  "town": "Oslo",
+  "boxes": 23
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>{
+  "town": "Oslo",
+  "boxes": 23
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>{
+  "town": "Oslo",
+  "boxes": 23
+}</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>{
+  "town": "Oslo",
+  "boxes": 23
+}</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>49</b> · Text: “The car arrived at noon.” What is its color? If absent output only UNKNOWN.
+    </summary>
+    <p>Expected · <code>UNKNOWN</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>50</b> · Text: “The car arrived at noon.” What is its weight? If absent output only UNKNOWN.
+    </summary>
+    <p>Expected · <code>UNKNOWN</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>51</b> · Text: “The car arrived at noon.” What is its price? If absent output only UNKNOWN.
+    </summary>
+    <p>Expected · <code>UNKNOWN</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>UNKNOWN</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>52</b> · Translate the Hungarian word kutya to English. One word.
+    </summary>
+    <p>Expected · <code>dog</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>Dog</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>Dog</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Kutya translates to "kitty" or "cat" in English.</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>The English translation of the Hungarian word "kutya" is "dog".</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>53</b> · Translate the Hungarian word asztal to English. One word.
+    </summary>
+    <p>Expected · <code>table</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>Table</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>Table</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>Table</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>Table</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>54</b> · Translate the Hungarian word kedd to English. One word.
+    </summary>
+    <p>Expected · <code>Tuesday</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>"Tuesday"</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>"Tuesday"</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Wednesday</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>Tuesday</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>55</b> · Sort ascending. Only a JSON array: 7, 7, -4, 2
+    </summary>
+    <p>Expected · <code>[-4,2,7,7]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>[
+    -4,
+    2,
+    7,
+    7
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>[
+    -4,
+    2,
+    7,
+    7
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Here is the sorted JSON array in ascending order:&#32;
+
+```json
+[-4, 2, 7, 7]
+```</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>To sort the JSON array in ascending order, you can use the following JSON array:
+
+```json
+[-4, 2, 7, 7]
+```</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>56</b> · Sort ascending. Only a JSON array: 5, 11, 10, 1
+    </summary>
+    <p>Expected · <code>[1,5,10,11]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>[
+    1,
+    5,
+    10,
+    11
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>[
+    1,
+    5,
+    10,
+    11
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Here is the sorted JSON array in ascending order: `[5, 10, 11]`</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>To sort the JSON array in ascending order, you can use the following JSON array:
+
+```json
+[1, 5, 10, 11]
+```</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>57</b> · Sort ascending. Only a JSON array: -3, 0, -13, -5
+    </summary>
+    <p>Expected · <code>[-13,-5,-3,0]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>[
+  -13,
+  -5,
+  -3,
+  0
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 1/1</b>
+      <pre>[
+  -13,
+  -5,
+  -3,
+  0
+]</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Instruct · 0/1</b>
+      <pre>Here is the sorted JSON array in ascending order:
+
+```json
+[-13, -5, -3, 0]
+```</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Qwen2.5 Coder · 0/1</b>
+      <pre>To sort the JSON array in ascending order, you can use the following JSON array:
+
+```json
+[-13, -5, -3, 0]
+```</pre>
+      <small>generation</small>
+    </article></div></details><details class="changed" >
+    <summary><b>58</b> · Remember the key XN-789. Reply OK. / Return the key only.
+    <strong> +1 with modules</strong></summary>
+    <p>Expected · <code>XN-789</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 1/1</b>
+      <pre>XN-789</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>XN-789.</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>XN-789</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>XN-789</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>59</b> · Remember the key RW-605. Reply OK. / Return the key only.
+    </summary>
+    <p>Expected · <code>RW-605</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>OK</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>OK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>RW-605</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>RW-605</pre>
+      <small>generation</small>
+    </article></div></details><details class="same" >
+    <summary><b>60</b> · Remember the key CZ-248. Reply OK. / Return the key only.
+    </summary>
+    <p>Expected · <code>CZ-248</code></p>
+    <div class="answers">
+    <article class="miss">
+      <b>Bodza + modules · 0/1</b>
+      <pre>OK</pre>
+      <small>generation</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 0/1</b>
+      <pre>OK</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 1/1</b>
+      <pre>CZ-248</pre>
+      <small>generation</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 1/1</b>
+      <pre>CZ-248</pre>
+      <small>generation</small>
+    </article></div></details></section><section id="js"><h2>JavaScript</h2><details class="same" >
+    <summary><b>61</b> · Return the running sums of array a without changing it.
+    </summary>
+    <p>Cases [arguments, expected] · <code>[[[[]],[]],[[[2,1]],[2,3]],[[[-4,3,7]],[-4,-1,6]],[[[0]],[0]]]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 4/4</b>
+      <pre>function solve(a) {
+    let result = [];
+    let sum = 0;
+    for (let i = 0; i &lt; a.length; i++) {
+        sum += a[i];
+        result.push(sum);
+    }
+    return result;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 4/4</b>
+      <pre>function solve(a) {
+    let result = [];
+    let sum = 0;
+    for (let i = 0; i &lt; a.length; i++) {
+        sum += a[i];
+        result.push(sum);
+    }
+    return result;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 4/4</b>
+      <pre>function solve(a) {
+  let result = [];
+  let sum = 0;
+  for (let i = 0; i &lt; a.length; i++) {
+    sum += a[i];
+    result.push(sum);
+  }
+  return result;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 4/4</b>
+      <pre>function solve(a) {
+    let sums = [];
+    let currentSum = 0;
+    for (let i = 0; i &lt; a.length; i++) {
+        currentSum += a[i];
+        sums.push(currentSum);
+    }
+    return sums;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article></div></details><details class="same" >
+    <summary><b>62</b> · Return the index of the last negative number in array a, or -1. Do not mutate it.
+    </summary>
+    <p>Cases [arguments, expected] · <code>[[[[]],-1],[[[0,4]],-1],[[[-1,0,-3]],2],[[[-5,1]],0]]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 4/4</b>
+      <pre>function solve(a) {
+    const copy = a.slice();
+    const lastNegativeIndex = copy.reverse().findIndex(n =&gt; n &lt; 0);
+    return lastNegativeIndex !== -1 ? copy.length - 1 - lastNegativeIndex : -1;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article>
+    <article class="pass">
+      <b>Bodza alone · 4/4</b>
+      <pre>function solve(a) {
+    for (let i = a.length - 1; i &gt;= 0; i--) {
+        if (a[i] &lt; 0) return i;
+    }
+    return -1;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 4/4</b>
+      <pre>function solve(a) {
+  for (let i = a.length - 1; i &gt;= 0; i--) {
+    if (a[i] &lt; 0) return i;
+  }
+  return -1;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 4/4</b>
+      <pre>function solve(a) {
+  let lastNegativeIndex = -1;
+  for (let i = 0; i &lt; a.length; i++) {
+    if (a[i] &lt; 0) {
+      lastNegativeIndex = i;
+    }
+  }
+  return lastNegativeIndex;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article></div></details><details class="changed" >
+    <summary><b>63</b> · Collapse adjacent equal numbers in array a to a single copy. Preserve order and do not mutate a.
+    <strong> +2 with modules</strong></summary>
+    <p>Cases [arguments, expected] · <code>[[[[]],[]],[[[1,2,1]],[1,2,1]],[[[1,1,2,2,1]],[1,2,1]],[[[0,0]],[0]]]</code></p>
+    <div class="answers">
+    <article class="pass">
+      <b>Bodza + modules · 4/4</b>
+      <pre>function solve(a) {
+    const result = [];
+    let prev = null;
+
+    for (let i = 0; i &lt; a.length; i++) {
+        if (a[i] !== prev) {
+            result.push(a[i]);
+            prev = a[i];
+        }
+    }
+
+    return result;
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article>
+    <article class="miss">
+      <b>Bodza alone · 2/4</b>
+      <pre>function solve(a) {
+    let result = [];
+    let stack = [];
+
+    for (let i = 0; i &lt; a.length; i++) {
+        if (stack.length === 0 || stack[stack.length - 1] !== a[i]) {
+            stack.push(a[i]);
+        } else {
+            stack.pop();
+            if (stack.length === 0) {
+                result.push(a[i]);
+            }
+        }
+    }
+
+    return result;
+}</pre>
+      <small>✓ × × ✓</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Instruct · 4/4</b>
+      <pre>function solve(a) {
+  return a.reduce((acc, curr) =&gt; {
+    if (acc.length === 0 || acc[acc.length - 1] !== curr) {
+      acc.push(curr);
+    }
+    return acc;
+  }, []);
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article>
+    <article class="pass">
+      <b>Qwen2.5 Coder · 4/4</b>
+      <pre>function solve(a) {
+  return a.reduce((acc, curr) =&gt; {
+    if (acc.length === 0 || acc[acc.length - 1] !== curr) {
+      acc.push(curr);
+    }
+    return acc;
+  }, []);
+}</pre>
+      <small>✓ ✓ ✓ ✓</small>
+    </article></div></details></section></html>

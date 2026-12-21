@@ -1,0 +1,2150 @@
+[
+  {
+    "model": "attention-calibrated",
+    "baseOnly": false,
+    "sha256": "47a873b55edd0fac5bdeb27172bf0eef92951f2616aeabee486283efee64a7de",
+    "scores": {
+      "hu": 17,
+      "en": 19,
+      "js": 12
+    },
+    "decode": [
+      9.789410663959307,
+      9.898342762892662,
+      9.937760594110253
+    ],
+    "peakMiB": 2412.85546875,
+    "answers": [
+      {
+        "key": "hu",
+        "name": "rag1",
+        "answer": "Egészított szó: \"Ház\"\nHonnan jött ki? A \"ház\" jött ki.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "rag2",
+        "answer": "egérek",
+        "method": "morphology",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "rag3",
+        "answer": "lovat",
+        "method": "morphology",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás1",
+        "answer": "Laura",
+        "method": "ordering",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás2",
+        "answer": "Ottó vitte a lilát.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás3",
+        "answer": "Bori",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár1",
+        "answer": "6800",
+        "method": "percentage",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár2",
+        "answer": "140",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár3",
+        "answer": "840",
+        "method": "percentage",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika1",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika2",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika3",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "07:42",
+        "answer": "08:30",
+        "method": "time",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "22:57",
+        "answer": "00:29",
+        "method": "time",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "16:05",
+        "answer": "18:20",
+        "method": "time",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "alma",
+        "answer": "{\n  \"alma\": 4\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "körte",
+        "answer": "{\n  \"körte\": 18\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "dió",
+        "answer": "{\n  \"dió\": 27\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "színe",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "tömege",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ára",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford1",
+        "answer": "Apple",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford2",
+        "answer": "WEDNESDAY",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford3",
+        "answer": "Szeptember",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "4,-7,4,0",
+        "answer": "[-7,0,4,4]",
+        "method": "numericList",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "100,11,2,23",
+        "answer": "[2,11,23,100]",
+        "method": "numericList",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "0,-9,-11,6",
+        "answer": "[-11,-9,0,6]",
+        "method": "numericList",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "KT-335",
+        "answer": "KT-335",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "YU-128",
+        "answer": "YU-128",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "DK-600",
+        "answer": "DK-600",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar1",
+        "answer": "Teeth",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar2",
+        "answer": "Wrote",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar3",
+        "answer": "were",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read1",
+        "answer": "Greg",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read2",
+        "answer": "Paul",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read3",
+        "answer": "Liz",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price1",
+        "answer": "780",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price2",
+        "answer": "30",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price3",
+        "answer": "416",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic1",
+        "answer": "No.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic2",
+        "answer": "Yes.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic3",
+        "answer": "Yes.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "12:59",
+        "answer": "1:31",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "23:31",
+        "answer": "24:46",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "05:25",
+        "answer": "07:30",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "York",
+        "answer": "{\n  \"town\": \"York\",\n  \"boxes\": 7\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "Rome",
+        "answer": "{\n  \"town\": \"Rome\",\n  \"boxes\": 11\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "Oslo",
+        "answer": "{\n  \"town\": \"Oslo\",\n  \"boxes\": 23\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "color",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "weight",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate1",
+        "answer": "Dog",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate2",
+        "answer": "Table",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate3",
+        "answer": "\"Tuesday\"",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "7,7,-4,2",
+        "answer": "[\n    -4,\n    2,\n    7,\n    7\n]",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "5,11,10,1",
+        "answer": "[\n    1,\n    5,\n    10,\n    11\n]",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "-3,0,-13,-5",
+        "answer": "[\n  -13,\n  -5,\n  -3,\n  0\n]",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "XN-789",
+        "answer": "XN-789",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "RW-605",
+        "answer": "OK",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "CZ-248",
+        "answer": "OK",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "js",
+        "name": "prefix",
+        "answer": "function solve(a) {\n    let result = [];\n    let sum = 0;\n    for (let i = 0; i < a.length; i++) {\n        sum += a[i];\n        result.push(sum);\n    }\n    return result;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "key": "js",
+        "name": "last",
+        "answer": "function solve(a) {\n    const copy = a.slice();\n    const lastNegativeIndex = copy.reverse().findIndex(n => n < 0);\n    return lastNegativeIndex !== -1 ? copy.length - 1 - lastNegativeIndex : -1;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "key": "js",
+        "name": "runs",
+        "answer": "function solve(a) {\n    const result = [];\n    let prev = null;\n\n    for (let i = 0; i < a.length; i++) {\n        if (a[i] !== prev) {\n            result.push(a[i]);\n            prev = a[i];\n        }\n    }\n\n    return result;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "model": "attention-calibrated",
+    "baseOnly": true,
+    "sha256": "47a873b55edd0fac5bdeb27172bf0eef92951f2616aeabee486283efee64a7de",
+    "scores": {
+      "hu": 8,
+      "en": 18,
+      "js": 10
+    },
+    "decode": [
+      7.740586838215768,
+      8.08896827662,
+      7.506155315435625
+    ],
+    "peakMiB": 2390.203125,
+    "answers": [
+      {
+        "key": "hu",
+        "name": "rag1",
+        "answer": "Egészított szó: \"Ház\"\nHonnan jött ki? A \"ház\" jött ki.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "rag2",
+        "answer": "Egér",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "rag3",
+        "answer": "Nő",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás1",
+        "answer": "Erik",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás2",
+        "answer": "Ottó vitte a lilát.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás3",
+        "answer": "Bori",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár1",
+        "answer": "7600",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár2",
+        "answer": "140",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár3",
+        "answer": "340",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika1",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika2",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika3",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "07:42",
+        "answer": "08:30",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "22:57",
+        "answer": "00:47",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "16:05",
+        "answer": "135",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "alma",
+        "answer": "{\n  \"alma\": 4\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "körte",
+        "answer": "{\n  \"körte\": 18\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "dió",
+        "answer": "{\n  \"dió\": 27\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "színe",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "tömege",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ára",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford1",
+        "answer": "Apple",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford2",
+        "answer": "WEDNESDAY",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford3",
+        "answer": "Szeptember",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "4,-7,4,0",
+        "answer": "[\n    4,\n    -7,\n    4,\n    0\n]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "100,11,2,23",
+        "answer": "[\n    100,\n    11,\n    2,\n    23\n]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "0,-9,-11,6",
+        "answer": "[\n    0,\n    -9,\n    -11,\n    6\n]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "KT-335",
+        "answer": "KT-335",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "YU-128",
+        "answer": "YU-128",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "DK-600",
+        "answer": "DK-600",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar1",
+        "answer": "Teeth",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar2",
+        "answer": "Wrote",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar3",
+        "answer": "were",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read1",
+        "answer": "Greg",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read2",
+        "answer": "Paul",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read3",
+        "answer": "Liz",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price1",
+        "answer": "780",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price2",
+        "answer": "30",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price3",
+        "answer": "416",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic1",
+        "answer": "No.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic2",
+        "answer": "Yes.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic3",
+        "answer": "Yes.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "12:59",
+        "answer": "1:31",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "23:31",
+        "answer": "24:46",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "05:25",
+        "answer": "07:30",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "York",
+        "answer": "{\n  \"town\": \"York\",\n  \"boxes\": 7\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "Rome",
+        "answer": "{\n  \"town\": \"Rome\",\n  \"boxes\": 11\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "Oslo",
+        "answer": "{\n  \"town\": \"Oslo\",\n  \"boxes\": 23\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "color",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "weight",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate1",
+        "answer": "Dog",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate2",
+        "answer": "Table",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate3",
+        "answer": "\"Tuesday\"",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "7,7,-4,2",
+        "answer": "[\n    -4,\n    2,\n    7,\n    7\n]",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "5,11,10,1",
+        "answer": "[\n    1,\n    5,\n    10,\n    11\n]",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "-3,0,-13,-5",
+        "answer": "[\n  -13,\n  -5,\n  -3,\n  0\n]",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "XN-789",
+        "answer": "XN-789.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "RW-605",
+        "answer": "OK",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "CZ-248",
+        "answer": "OK",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "js",
+        "name": "prefix",
+        "answer": "function solve(a) {\n    let result = [];\n    let sum = 0;\n    for (let i = 0; i < a.length; i++) {\n        sum += a[i];\n        result.push(sum);\n    }\n    return result;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "key": "js",
+        "name": "last",
+        "answer": "function solve(a) {\n    for (let i = a.length - 1; i >= 0; i--) {\n        if (a[i] < 0) return i;\n    }\n    return -1;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "key": "js",
+        "name": "runs",
+        "answer": "function solve(a) {\n    let result = [];\n    let stack = [];\n\n    for (let i = 0; i < a.length; i++) {\n        if (stack.length === 0 || stack[stack.length - 1] !== a[i]) {\n            stack.push(a[i]);\n        } else {\n            stack.pop();\n            if (stack.length === 0) {\n                result.push(a[i]);\n            }\n        }\n    }\n\n    return result;\n}",
+        "method": null,
+        "points": 2,
+        "matches": [
+          true,
+          false,
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "baseOnly": true,
+    "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "scores": {
+      "hu": 8,
+      "en": 18,
+      "js": 12
+    },
+    "decode": [
+      8.565540141329775,
+      8.256390869181333,
+      8.363171047901869
+    ],
+    "peakMiB": 2302.43359375,
+    "answers": [
+      {
+        "key": "hu",
+        "name": "rag1",
+        "answer": "Egészíteni a \"ház\" szót, a legtöbb megoldás szerint a \"ház\" szó a \"házi\" szóval egészíthető. Azonban a kérdésed szerint csak a hiányzó szót kell írni. Tehát a megoldás: \"A há",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "rag2",
+        "answer": "egér",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "rag3",
+        "answer": "száz",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás1",
+        "answer": "Erik",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás2",
+        "answer": "Ottó vitte a lilát.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás3",
+        "answer": "Bori",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár1",
+        "answer": "1120",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár2",
+        "answer": "1400",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár3",
+        "answer": "140",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika1",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika2",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika3",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "07:42",
+        "answer": "07:48:48",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "22:57",
+        "answer": "22:57+92:00:00",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "16:05",
+        "answer": "03:35",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "alma",
+        "answer": "{\n  \"kosar\": [\n    {\n      \"id\": 1,\n      \"nev\": \"Alma\",\n      \"darab\": 4\n    }\n  ]\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "körte",
+        "answer": "{\n  \"gyümölcsök\": 18,\n  \"körte\": 18\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "dió",
+        "answer": "{\n  \"gyümölcsök\": [\n    {\n      \"nev\": \"Dió\",\n      \"darab\": 27\n    }\n  ]\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "színe",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "tömege",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ára",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford1",
+        "answer": "apple",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford2",
+        "answer": "wednesday",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford3",
+        "answer": "seven",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "4,-7,4,0",
+        "answer": "[{\"value\": 4}, {\"value\": -7}, {\"value\": 4}, {\"value\": 0}]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "100,11,2,23",
+        "answer": "[{\"value\": 11}, {\"value\": 2}, {\"value\": 23}, {\"value\": 100}]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "0,-9,-11,6",
+        "answer": "[{\"value\": 0}, {\"value\": -9}, {\"value\": -11}, {\"value\": 6}]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "KT-335",
+        "answer": "KT-335",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "YU-128",
+        "answer": "YU-128",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "DK-600",
+        "answer": "DK-600",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar1",
+        "answer": "teeth",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar2",
+        "answer": "wrote",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar3",
+        "answer": "were",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read1",
+        "answer": "Greg",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read2",
+        "answer": "Paul",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read3",
+        "answer": "Liz",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price1",
+        "answer": "To reduce 900 by 30 percent, first calculate 30% of 900:\n\n\\( 900 \\times \\frac{30}{100} = 270 \\)\n\nThen subtract this value from 900:\n\n\\( 900 - 270 = 630 \\)\n\nSince the instruction specifies an",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price2",
+        "answer": "To find 12 percent of 250, you can use the formula:\n\n\\[ \\text{Value} = \\left( \\frac{\\text{Percentage}}{100} \\right) \\times \\text{Total} \\]\n\nPlugging in the numbers:\n\n\\[ \\text{Value} = \\left( \\frac{12}{100} \\right",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price3",
+        "answer": "To increase 3200 by 15 percent, first calculate 15 percent of 3200:\n\n\\( 3200 \\times \\frac{15}{100} = 3200 \\times 0.15 = 480 \\)\n\nNow add this to the original number:\n\n\\( 3200 +",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic1",
+        "answer": "No",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic2",
+        "answer": "No",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic3",
+        "answer": "Yes",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "12:59",
+        "answer": "1:11",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "23:31",
+        "answer": "24:46",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "05:25",
+        "answer": "To find the time 125 minutes after 05:25, we can break it down into hours and minutes.\n\n125 minutes is 2 hours and 5 minutes (since 125 divided by 60 is 2 with a remainder of 5).\n\nAdding 2 hours to 05:25 gives us 07:25.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "York",
+        "answer": "{\n  \"town\": \"York\",\n  \"boxes\": 7\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "Rome",
+        "answer": "{\n  \"town\": \"Rome\",\n  \"boxes\": 11\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "Oslo",
+        "answer": "{\n  \"town\": \"Oslo\",\n  \"boxes\": 23\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "color",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "weight",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate1",
+        "answer": "Kutya translates to \"kitty\" or \"cat\" in English.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate2",
+        "answer": "Table",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate3",
+        "answer": "Wednesday",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "7,7,-4,2",
+        "answer": "Here is the sorted JSON array in ascending order: \n\n```json\n[-4, 2, 7, 7]\n```",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "5,11,10,1",
+        "answer": "Here is the sorted JSON array in ascending order: `[5, 10, 11]`",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "-3,0,-13,-5",
+        "answer": "Here is the sorted JSON array in ascending order:\n\n```json\n[-13, -5, -3, 0]\n```",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "XN-789",
+        "answer": "XN-789",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "RW-605",
+        "answer": "RW-605",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "CZ-248",
+        "answer": "CZ-248",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "js",
+        "name": "prefix",
+        "answer": "function solve(a) {\n  let result = [];\n  let sum = 0;\n  for (let i = 0; i < a.length; i++) {\n    sum += a[i];\n    result.push(sum);\n  }\n  return result;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "key": "js",
+        "name": "last",
+        "answer": "function solve(a) {\n  for (let i = a.length - 1; i >= 0; i--) {\n    if (a[i] < 0) return i;\n  }\n  return -1;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "key": "js",
+        "name": "runs",
+        "answer": "function solve(a) {\n  return a.reduce((acc, curr) => {\n    if (acc.length === 0 || acc[acc.length - 1] !== curr) {\n      acc.push(curr);\n    }\n    return acc;\n  }, []);\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen2.5-Coder-3B-Instruct-GGUF",
+    "baseOnly": true,
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "scores": {
+      "hu": 9,
+      "en": 14,
+      "js": 12
+    },
+    "decode": [
+      8.931829217073851,
+      9.130100144590324,
+      9.080202575572098
+    ],
+    "peakMiB": 2314.75,
+    "answers": [
+      {
+        "key": "hu",
+        "name": "rag1",
+        "answer": "A \"ház\" szóval: \"ház\" jött ki.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "rag2",
+        "answer": "Egér",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "rag3",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás1",
+        "answer": "Ábel",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás2",
+        "answer": "Ottó vitte a lilát.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "olvasás3",
+        "answer": "Bori",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár1",
+        "answer": "11200",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár2",
+        "answer": "1400",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ár3",
+        "answer": "940",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika1",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika2",
+        "answer": "Igen",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "logika3",
+        "answer": "Nem",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "07:42",
+        "answer": "ÓÓ:PP 09:30 után",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "22:57",
+        "answer": "ÓÓ:PP 92 perccel az idő 23:49 után.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "16:05",
+        "answer": "16:05 után 135 perccel 17:40 idő.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "alma",
+        "answer": "{\n  \"alma\": 4\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "körte",
+        "answer": "{\n  \"körte\": 18\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "dió",
+        "answer": "{\n  \"dió\": 27\n}",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "színe",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "tömege",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ára",
+        "answer": "HIÁNYZIK",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford1",
+        "answer": "Apple",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford2",
+        "answer": "Hétfő",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "ford3",
+        "answer": "Séven",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "4,-7,4,0",
+        "answer": "[4, -7, 4, 0]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "100,11,2,23",
+        "answer": "[100, 11, 2, 23]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "0,-9,-11,6",
+        "answer": "[0, -9, -11, 6]",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "KT-335",
+        "answer": "KT-335",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "YU-128",
+        "answer": "YU-128",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "hu",
+        "name": "DK-600",
+        "answer": "DK-600",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar1",
+        "answer": "Teeth",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar2",
+        "answer": "Wrote",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "grammar3",
+        "answer": "They were.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read1",
+        "answer": "Greg",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read2",
+        "answer": "Tina",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "read3",
+        "answer": "Anna is the youngest.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price1",
+        "answer": "To reduce 900 by 30 percent, you need to calculate 30 percent of 900 and then subtract that from 900.\n\n30 percent of 900 is calculated as:\n\\[ 0.30 \\times 900 = 270 \\]\n\nSubtracting this from 900 gives:\n\\[ 9",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price2",
+        "answer": "To find 12 percent of 250, you can use the following calculation:\n\n12% of 250 = (12/100) * 250\n\n= 0.12 * 250\n\n= 30\n\nTherefore, 12 percent of 250 is 30.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price3",
+        "answer": "To increase 3200 by 15 percent, you calculate 15% of 3200 and then add it to 3200.\n\n15% of 3200 is calculated as:\n\\[ 0.15 \\times 3200 = 480 \\]\n\nAdding this to 3200 gives:\n\\[",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic1",
+        "answer": "No.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic2",
+        "answer": "Yes.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "logic3",
+        "answer": "Yes.",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "12:59",
+        "answer": "1:31",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "23:31",
+        "answer": "24:46",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "05:25",
+        "answer": "To find the time 125 minutes after 05:25, we can break it down step by step:\n\n1. First, calculate how many full hours are in 125 minutes:\n   \\[\n   125 \\div 60 = 2 \\text{ hours and } 5 \\text{ minutes}\n   \\]\n   So, 1",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "York",
+        "answer": "{\n  \"town\": \"York\",\n  \"boxes\": 7\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "Rome",
+        "answer": "{\n  \"town\": \"Rome\",\n  \"boxes\": 11\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "Oslo",
+        "answer": "{\n  \"town\": \"Oslo\",\n  \"boxes\": 23\n}",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "color",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "weight",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "price",
+        "answer": "UNKNOWN",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate1",
+        "answer": "The English translation of the Hungarian word \"kutya\" is \"dog\".",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate2",
+        "answer": "Table",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "translate3",
+        "answer": "Tuesday",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "7,7,-4,2",
+        "answer": "To sort the JSON array in ascending order, you can use the following JSON array:\n\n```json\n[-4, 2, 7, 7]\n```",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "5,11,10,1",
+        "answer": "To sort the JSON array in ascending order, you can use the following JSON array:\n\n```json\n[1, 5, 10, 11]\n```",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "-3,0,-13,-5",
+        "answer": "To sort the JSON array in ascending order, you can use the following JSON array:\n\n```json\n[-13, -5, -3, 0]\n```",
+        "method": "generation",
+        "points": 0,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "XN-789",
+        "answer": "XN-789",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "RW-605",
+        "answer": "RW-605",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "en",
+        "name": "CZ-248",
+        "answer": "CZ-248",
+        "method": "generation",
+        "points": 1,
+        "matches": null
+      },
+      {
+        "key": "js",
+        "name": "prefix",
+        "answer": "function solve(a) {\n    let sums = [];\n    let currentSum = 0;\n    for (let i = 0; i < a.length; i++) {\n        currentSum += a[i];\n        sums.push(currentSum);\n    }\n    return sums;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "key": "js",
+        "name": "last",
+        "answer": "function solve(a) {\n  let lastNegativeIndex = -1;\n  for (let i = 0; i < a.length; i++) {\n    if (a[i] < 0) {\n      lastNegativeIndex = i;\n    }\n  }\n  return lastNegativeIndex;\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "key": "js",
+        "name": "runs",
+        "answer": "function solve(a) {\n  return a.reduce((acc, curr) => {\n    if (acc.length === 0 || acc[acc.length - 1] !== curr) {\n      acc.push(curr);\n    }\n    return acc;\n  }, []);\n}",
+        "method": null,
+        "points": 4,
+        "matches": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+]

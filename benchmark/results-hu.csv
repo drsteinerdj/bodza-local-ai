@@ -1,0 +1,5 @@
+﻿Mért változat;Magyar /30;Angol /30;JavaScript /12;Token/s;Csúcs MiB;GGUF SHA256;Kezdés UTC
+attention-calibrated (modulokkal);17;19;12;9,90;2413;47a873b55edd0fac5bdeb27172bf0eef92951f2616aeabee486283efee64a7de;2026-12-21T15-51-46.077Z
+attention-calibrated (önálló);8;18;10;7,74;2390;47a873b55edd0fac5bdeb27172bf0eef92951f2616aeabee486283efee64a7de;2026-12-21T15-55-20.426Z
+Qwen2.5-3B-Instruct-GGUF (önálló);8;18;12;8,36;2302;626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d;2026-12-21T16-04-48.658Z
+Qwen2.5-Coder-3B-Instruct-GGUF (önálló);9;14;12;9,08;2315;724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7;2026-12-21T16-20-44.212Z
