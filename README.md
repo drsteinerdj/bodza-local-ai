@@ -1,6 +1,6 @@
 # Bodza · Local AI for Hungarian tasks
 
-**Built with Qwen** · CPU only · 3.4B parameters · Evaluation by Dávid Szabó
+**Built with Qwen** · CPU only · 3.4B parameters · Project concept and direction by Dávid Szabó
 
 Can a local language model handle Hungarian time arithmetic more reliably with a small amount of task-specific code? On a fixed set of 30 Hungarian prompts, enabling Bodza's modules raised the score from **8 to 17**. Nine answers improved and none regressed.
 
@@ -31,9 +31,13 @@ For a side-by-side comparison, download the repository ZIP, extract it and open 
 
 The first two rows isolate the module switch. All four runs used four CPU threads. Three short speed samples cannot establish a causal speedup. The coding score covers three functions with four cases each.
 
-## What I built
+## My role and AI assistance
 
-I integrated Hungarian task recognition with a local inference runtime, calibrated two weight matrices in the final transformer block, and evaluated the resulting system against size-matched baselines.
+I proposed Bodza, set the goals and directed the project. I relied on ChatGPT, Codex and Claude to turn the idea into working code, run experiments and tests, and prepare the documentation.
+
+## How Bodza works
+
+Bodza combines Hungarian task recognition with local inference. Two weight matrices in the final transformer block were calibrated. The comparison above measures the effect of enabling the modules with those weights held fixed.
 
 | Path through Bodza | Hungarian hits | Example |
 |---|---:|---|
